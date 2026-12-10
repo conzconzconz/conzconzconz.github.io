@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://polina-vetrova.ru/sitemap.xml
+Sitemap: https://conzconzconz.github.io/sitemap.xml
