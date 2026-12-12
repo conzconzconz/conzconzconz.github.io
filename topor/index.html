@@ -52,8 +52,8 @@ header .phone{color:var(--gold);font-weight:600;white-space:nowrap}
 .hero .cta{display:flex;gap:12px;flex-wrap:wrap}
 .hero .facts{display:flex;gap:30px;margin-top:38px;flex-wrap:wrap;color:var(--muted);font-size:14px}
 .hero .facts b{display:block;font-family:Oswald,sans-serif;font-size:26px;color:var(--ink);letter-spacing:.04em}
-.heroimg{position:relative;border:1px solid var(--line);overflow:hidden;box-shadow:0 30px 60px -40px #000;aspect-ratio:5/6;max-height:560px}
-.heroimg img{width:100%;height:100%;object-fit:cover;display:block;filter:contrast(1.05) saturate(.9)}
+.heroimg{position:relative;border:1px solid var(--line);overflow:hidden;box-shadow:0 30px 60px -40px #000;aspect-ratio:4/3}
+.heroimg img{width:100%;height:100%;object-fit:cover;display:block;filter:contrast(1.04) saturate(.92)}
 .heroimg:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,18,18,.15),rgba(18,18,18,.55))}
 .heroimg .badge{position:absolute;left:18px;bottom:18px;z-index:2;background:#121212;border:1px solid var(--gold);color:var(--gold);padding:10px 14px;font:600 12px/1 Manrope;letter-spacing:.18em;text-transform:uppercase}
 .gallery{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;margin-top:40px}
@@ -72,10 +72,10 @@ header .phone{color:var(--gold);font-weight:600;white-space:nowrap}
 .svc .time{font-size:13px;color:var(--muted)}
 /* masters */
 .masters{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
-.master{border:1px solid var(--line);background:var(--card);padding:24px;text-align:center}
-.avatar{width:84px;height:84px;margin:0 auto 16px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#2a2a2a,#1a1a1a);border:1px solid var(--gold);font-family:Oswald,sans-serif;font-size:28px;color:var(--gold);letter-spacing:.06em}
+.master{border:1px solid var(--line);background:var(--card);padding:0 0 24px;text-align:center;overflow:hidden}
+.master img{width:100%;height:240px;object-fit:cover;object-position:center 22%;display:block;margin-bottom:18px;filter:contrast(1.03) saturate(.95)}
 .master h3{font-size:18px;letter-spacing:.05em}
-.master p{font-size:14px;color:var(--muted);margin-top:6px}
+.master p{font-size:14px;color:var(--muted);margin-top:6px;padding:0 20px}
 /* steps */
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px;counter-reset:s}
 .step{counter-increment:s;border-top:2px solid var(--line);padding-top:20px}
@@ -162,9 +162,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;
   <h2>Кто стрижёт<span>.</span></h2>
   <p class="lead">Записывайтесь к конкретному мастеру — или доверьтесь администратору, он подберёт по времени.</p>
   <div class="masters">
-    <article class="master"><div class="avatar">А</div><h3>Артём</h3><p>8 лет в профессии. Классика, фейды, борода. Любит короткие формы.</p></article>
-    <article class="master"><div class="avatar">К</div><h3>Кирилл</h3><p>5 лет. Текстурированные стрижки, работа с вьющимися волосами.</p></article>
-    <article class="master"><div class="avatar">Д</div><h3>Данил</h3><p>4 года. Бритьё опасной бритвой и уход за бородой.</p></article>
+    <article class="master"><img src="img/master-1.jpg" alt="Артём, барбер"><h3>Артём</h3><p>8 лет в профессии. Классика, фейды, борода. Любит короткие формы.</p></article>
+    <article class="master"><img src="img/master-2.jpg" alt="Кирилл, барбер"><h3>Кирилл</h3><p>5 лет. Текстурированные стрижки, работа с вьющимися волосами.</p></article>
+    <article class="master"><img src="img/master-3.jpg" alt="Данил, барбер"><h3>Данил</h3><p>4 года. Бритьё опасной бритвой и уход за бородой.</p></article>
   </div>
 </div></section>
 
@@ -174,7 +174,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;
   <p class="lead">Не «до и после» с ретушью, а обычный день в кресле: стрижка, борода, укладка.</p>
   <div class="gallery">
     <figure><img src="img/work-1.jpg" alt="Барбер стрижёт клиента у зеркала" loading="lazy"><figcaption>Стрижка с укладкой · 45 минут</figcaption></figure>
-    <figure><img src="img/work-3.jpg" alt="Работа ножницами: окантовка затылка" loading="lazy"><figcaption>Окантовка и переход · машинка + ножницы</figcaption></figure>
+    <figure><img src="img/work-2.jpg" alt="Бритьё опасной бритвой, крупный план" loading="lazy"><figcaption>Бритьё опасной бритвой · 40 минут</figcaption></figure>
   </div>
 </div></section>
 
