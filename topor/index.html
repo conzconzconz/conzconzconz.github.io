@@ -52,13 +52,15 @@ header .phone{color:var(--gold);font-weight:600;white-space:nowrap}
 .hero .cta{display:flex;gap:12px;flex-wrap:wrap}
 .hero .facts{display:flex;gap:30px;margin-top:38px;flex-wrap:wrap;color:var(--muted);font-size:14px}
 .hero .facts b{display:block;font-family:Oswald,sans-serif;font-size:26px;color:var(--ink);letter-spacing:.04em}
-.pole{position:relative;border:1px solid var(--line);background:
-  repeating-linear-gradient(90deg, rgba(255,255,255,.035) 0 10px, transparent 10px 22px),
-  repeating-linear-gradient(0deg, #f4efe6 0 22px, #e9e1d2 22px 24px, #f4efe6 24px 46px, #4a4a4a 46px 48px);
-  height:420px;overflow:hidden;box-shadow:0 30px 60px -40px #000}
-.pole:before,.pole:after{content:"";position:absolute;left:50%;top:50%;width:120%;height:6px;background:var(--gold);transform:translate(-50%,-50%) rotate(-24deg);box-shadow:0 0 24px rgba(201,162,39,.6)}
-.pole:after{transform:translate(-50%,-50%) rotate(24deg);width:80%;height:3px;background:rgba(18,18,18,.65)}
-.pole .badge{position:absolute;left:20px;bottom:20px;z-index:2;background:#121212;border:1px solid var(--gold);color:var(--gold);padding:10px 14px;font:600 12px/1 Manrope;letter-spacing:.18em;text-transform:uppercase}
+.heroimg{position:relative;border:1px solid var(--line);overflow:hidden;box-shadow:0 30px 60px -40px #000;aspect-ratio:5/6;max-height:560px}
+.heroimg img{width:100%;height:100%;object-fit:cover;display:block;filter:contrast(1.05) saturate(.9)}
+.heroimg:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,18,18,.15),rgba(18,18,18,.55))}
+.heroimg .badge{position:absolute;left:18px;bottom:18px;z-index:2;background:#121212;border:1px solid var(--gold);color:var(--gold);padding:10px 14px;font:600 12px/1 Manrope;letter-spacing:.18em;text-transform:uppercase}
+.gallery{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;margin-top:40px}
+.gallery figure{position:relative;overflow:hidden;border:1px solid var(--line);margin:0}
+.gallery img{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:4/3;transition:transform .5s}
+.gallery figure:hover img{transform:scale(1.03)}
+.gallery figcaption{position:absolute;left:0;bottom:0;right:0;padding:14px 16px;background:linear-gradient(0deg,rgba(18,18,18,.9),transparent);font-size:13px;color:var(--ink);letter-spacing:.04em}
 /* services */
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
 .svc{border:1px solid var(--line);background:var(--card);padding:26px 22px;transition:.2s;position:relative}
@@ -115,6 +117,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;
   <a class="logo" href="#top"><i>Т</i>ТОПОР</a>
   <nav>
     <a href="#services">Услуги</a>
+    <a href="#works">Работы</a>
     <a href="#masters">Мастера</a>
     <a href="#how">Как проходит</a>
     <a href="#booking">Запись</a>
@@ -137,7 +140,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;
       <div><b>3 мастера</b>с опытом от 4 лет</div>
     </div>
   </div>
-  <div class="pole" aria-hidden="true"><div class="badge">Barbershop · Est. 2016</div></div>
+  <div class="heroimg"><img src="img/hero.jpg" alt="Барбер за работой: стрижка машинкой и ножницами"><div class="badge">Barbershop · Est. 2016</div></div>
 </div></section>
 
 <section id="services"><div class="wrap">
@@ -162,6 +165,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;
     <article class="master"><div class="avatar">А</div><h3>Артём</h3><p>8 лет в профессии. Классика, фейды, борода. Любит короткие формы.</p></article>
     <article class="master"><div class="avatar">К</div><h3>Кирилл</h3><p>5 лет. Текстурированные стрижки, работа с вьющимися волосами.</p></article>
     <article class="master"><div class="avatar">Д</div><h3>Данил</h3><p>4 года. Бритьё опасной бритвой и уход за бородой.</p></article>
+  </div>
+</div></section>
+
+<section id="works"><div class="wrap">
+  <div class="eyebrow">Работы</div>
+  <h2>Как это выглядит<span>.</span></h2>
+  <p class="lead">Не «до и после» с ретушью, а обычный день в кресле: стрижка, борода, укладка.</p>
+  <div class="gallery">
+    <figure><img src="img/work-1.jpg" alt="Барбер стрижёт клиента у зеркала" loading="lazy"><figcaption>Стрижка с укладкой · 45 минут</figcaption></figure>
+    <figure><img src="img/work-3.jpg" alt="Работа ножницами: окантовка затылка" loading="lazy"><figcaption>Окантовка и переход · машинка + ножницы</figcaption></figure>
   </div>
 </div></section>
 
