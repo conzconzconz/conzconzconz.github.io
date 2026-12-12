@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://conzconzconz.github.io/sitemap.xml
