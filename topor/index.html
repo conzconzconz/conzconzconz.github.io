@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Барбершоп «Топор» в Перми — мужские стрижки, борода, бритьё</title>
+<meta name="description" content="Барбершоп «Топор» в Перми: мужские стрижки, оформление бороды, бритьё опасной бритвой. Запись по времени, без очередей. Ежедневно 10:00–21:00.">
+<meta property="og:title" content="Барбершоп «Топор» в Перми">
+<meta property="og:description" content="Мужские стрижки и борода. Запись по времени — без очередей.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23121212'/%3E%3Cpath d='M20 12l24 40M44 12L20 52' stroke='%23C9A227' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#121212; --bg2:#171717; --card:#1c1c1c; --line:#2c2c2c;
+  --ink:#F2EDE4; --muted:#9d968a; --gold:#C9A227; --gold2:#E3B93C;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,.disp{font-family:Oswald,sans-serif;font-weight:600;line-height:1.05;letter-spacing:.01em;text-transform:uppercase}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+section{padding:86px 0}
+.eyebrow{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:14px}
+h2{font-size:clamp(30px,4.4vw,52px);margin-bottom:12px}
+h2 span{color:var(--gold)}
+.lead{color:var(--muted);max-width:620px;font-size:17px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 30px;border:1px solid var(--gold);background:var(--gold);color:#141210;font:600 14px/1 Manrope,sans-serif;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;transition:.2s}
+.btn:hover{background:var(--gold2);border-color:var(--gold2)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--gold);color:var(--gold)}
+/* header */
+header{position:sticky;top:0;z-index:30;background:rgba(18,18,18,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:20px;flex-wrap:nowrap}
+.logo{display:flex;align-items:center;gap:10px;font-family:Oswald,sans-serif;font-size:24px;font-weight:700;letter-spacing:.18em;white-space:nowrap}
+.logo i{display:grid;place-items:center;width:34px;height:34px;border:1px solid var(--gold);color:var(--gold);font-style:normal;font-size:18px}
+nav{display:flex;gap:22px;flex-wrap:nowrap}
+nav a{font-size:14px;color:var(--muted);white-space:nowrap;transition:.2s}
+nav a:hover{color:var(--gold)}
+header .phone{color:var(--gold);font-weight:600;white-space:nowrap}
+/* hero */
+.hero{position:relative;padding:70px 0 60px;background:
+  radial-gradient(80% 60% at 78% 18%, rgba(201,162,39,.13) 0%, transparent 60%),
+  linear-gradient(180deg,#141414,#101010)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}
+.hero h1{font-size:clamp(40px,6vw,78px);margin:8px 0 20px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero .lead{font-size:18px;margin-bottom:30px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero .facts{display:flex;gap:30px;margin-top:38px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.hero .facts b{display:block;font-family:Oswald,sans-serif;font-size:26px;color:var(--ink);letter-spacing:.04em}
+.pole{position:relative;border:1px solid var(--line);background:
+  repeating-linear-gradient(90deg, rgba(255,255,255,.035) 0 10px, transparent 10px 22px),
+  repeating-linear-gradient(0deg, #f4efe6 0 22px, #e9e1d2 22px 24px, #f4efe6 24px 46px, #4a4a4a 46px 48px);
+  height:420px;overflow:hidden;box-shadow:0 30px 60px -40px #000}
+.pole:before,.pole:after{content:"";position:absolute;left:50%;top:50%;width:120%;height:6px;background:var(--gold);transform:translate(-50%,-50%) rotate(-24deg);box-shadow:0 0 24px rgba(201,162,39,.6)}
+.pole:after{transform:translate(-50%,-50%) rotate(24deg);width:80%;height:3px;background:rgba(18,18,18,.65)}
+.pole .badge{position:absolute;left:20px;bottom:20px;z-index:2;background:#121212;border:1px solid var(--gold);color:var(--gold);padding:10px 14px;font:600 12px/1 Manrope;letter-spacing:.18em;text-transform:uppercase}
+/* services */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.svc{border:1px solid var(--line);background:var(--card);padding:26px 22px;transition:.2s;position:relative}
+.svc:hover{border-color:var(--gold);transform:translateY(-3px)}
+.svc h3{font-size:19px;margin-bottom:8px;letter-spacing:.04em}
+.svc p{font-size:14px;color:var(--muted);min-height:44px}
+.svc .row{display:flex;justify-content:space-between;align-items:baseline;margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+.svc .price{font-family:Oswald,sans-serif;font-size:24px;color:var(--gold);letter-spacing:.03em}
+.svc .time{font-size:13px;color:var(--muted)}
+/* masters */
+.masters{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.master{border:1px solid var(--line);background:var(--card);padding:24px;text-align:center}
+.avatar{width:84px;height:84px;margin:0 auto 16px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#2a2a2a,#1a1a1a);border:1px solid var(--gold);font-family:Oswald,sans-serif;font-size:28px;color:var(--gold);letter-spacing:.06em}
+.master h3{font-size:18px;letter-spacing:.05em}
+.master p{font-size:14px;color:var(--muted);margin-top:6px}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px;counter-reset:s}
+.step{counter-increment:s;border-top:2px solid var(--line);padding-top:20px}
+.step:before{content:"0" counter(s);font-family:Oswald,sans-serif;font-size:14px;color:var(--gold);letter-spacing:.16em;display:block;margin-bottom:10px}
+.step h3{font-size:17px;margin-bottom:6px}
+.step p{font-size:14px;color:var(--muted)}
+/* booking */
+.booking{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.booking .wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+form{display:grid;gap:14px;margin-top:8px}
+label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+input,select{width:100%;margin-top:6px;padding:14px;background:#101010;border:1px solid var(--line);color:var(--ink);font:15px Manrope,sans-serif}
+input:focus,select:focus{outline:none;border-color:var(--gold)}
+form .btn{margin-top:6px}
+.note{font-size:12px;color:var(--muted);margin-top:6px}
+.ok{display:none;border:1px solid var(--gold);padding:16px;color:var(--gold);font-size:15px;margin-top:8px}
+.contacts{margin-top:26px;display:grid;gap:10px;color:var(--muted);font-size:15px}
+.contacts b{color:var(--ink)}
+.contacts a{color:var(--gold)}
+/* footer */
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center}
+@media (max-width:980px){
+  .hero .wrap,.booking .wrap{grid-template-columns:1fr;gap:36px}
+  .pole{height:280px;max-width:520px}
+  .grid3,.masters{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr}
+}
+@media (max-width:720px){
+  nav,header .phone{display:none}
+  section{padding:64px 0}
+  .grid3,.masters,.steps{grid-template-columns:1fr}
+  .hero h1{font-size:44px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#top"><i>Т</i>ТОПОР</a>
+  <nav>
+    <a href="#services">Услуги</a>
+    <a href="#masters">Мастера</a>
+    <a href="#how">Как проходит</a>
+    <a href="#booking">Запись</a>
+  </nav>
+  <a class="phone" href="tel:+73420000000">+7 (342) 000-00-00</a>
+</div></header>
+
+<section class="hero" id="top"><div class="wrap">
+  <div>
+    <div class="eyebrow">Барбершоп · Пермь · с 2016 года</div>
+    <h1>Стрижка, которая <em>держит форму</em></h1>
+    <p class="lead">Мужские стрижки, борода и бритьё. Работаем по записи — без очередей и ожидания в кресле. Приходите к своему времени, уходите через час.</p>
+    <div class="cta">
+      <a class="btn" href="#booking">Записаться</a>
+      <a class="btn ghost" href="#services">Услуги и цены</a>
+    </div>
+    <div class="facts">
+      <div><b>10:00–21:00</b>ежедневно</div>
+      <div><b>45 мин</b>средняя стрижка</div>
+      <div><b>3 мастера</b>с опытом от 4 лет</div>
+    </div>
+  </div>
+  <div class="pole" aria-hidden="true"><div class="badge">Barbershop · Est. 2016</div></div>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <div class="eyebrow">Услуги</div>
+  <h2>Что делаем<span>.</span></h2>
+  <p class="lead">Цены фиксированные, без «от» и доплат за длину волос. В каждую стрижку входит консультация и укладка.</p>
+  <div class="grid3">
+    <article class="svc"><h3>Мужская стрижка</h3><p>Форма под тип лица, окантовка, укладка. Обсуждаем, как будете носить.</p><div class="row"><span class="price">1 800 ₽</span><span class="time">45 мин</span></div></article>
+    <article class="svc"><h3>Стрижка машинкой</h3><p>Короткая форма одной длиной или с переходом. Быстро и чётко.</p><div class="row"><span class="price">1 200 ₽</span><span class="time">30 мин</span></div></article>
+    <article class="svc"><h3>Оформление бороды</h3><p>Контур, длина, форма под стрижку. С маслом и горячим полотенцем.</p><div class="row"><span class="price">1 000 ₽</span><span class="time">30 мин</span></div></article>
+    <article class="svc"><h3>Бритьё опасной бритвой</h3><p>Классическое бритьё с распариванием. Кожа после — как новая.</p><div class="row"><span class="price">1 500 ₽</span><span class="time">40 мин</span></div></article>
+    <article class="svc"><h3>Камуфляж седины</h3><p>Мягкое тонирование, без эффекта «покрасился». Держится 3–4 недели.</p><div class="row"><span class="price">1 400 ₽</span><span class="time">40 мин</span></div></article>
+    <article class="svc"><h3>Отец и сын</h3><p>Две стрижки подряд, в одном кресле. Скидка за компанию.</p><div class="row"><span class="price">2 600 ₽</span><span class="time">60 мин</span></div></article>
+  </div>
+</div></section>
+
+<section id="masters" style="background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+  <div class="eyebrow">Мастера</div>
+  <h2>Кто стрижёт<span>.</span></h2>
+  <p class="lead">Записывайтесь к конкретному мастеру — или доверьтесь администратору, он подберёт по времени.</p>
+  <div class="masters">
+    <article class="master"><div class="avatar">А</div><h3>Артём</h3><p>8 лет в профессии. Классика, фейды, борода. Любит короткие формы.</p></article>
+    <article class="master"><div class="avatar">К</div><h3>Кирилл</h3><p>5 лет. Текстурированные стрижки, работа с вьющимися волосами.</p></article>
+    <article class="master"><div class="avatar">Д</div><h3>Данил</h3><p>4 года. Бритьё опасной бритвой и уход за бородой.</p></article>
+  </div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <div class="eyebrow">Как проходит</div>
+  <h2>Час — и вы свободны<span>.</span></h2>
+  <div class="steps">
+    <div class="step"><h3>Запись</h3><p>Онлайн или по телефону. Выбираете услугу, мастера и время.</p></div>
+    <div class="step"><h3>Консультация</h3><p>Смотрим волосы, обсуждаем форму и как вы её укладываете дома.</p></div>
+    <div class="step"><h3>Стрижка</h3><p>Работаем без спешки. Кофе или чай — за счёт заведения.</p></div>
+    <div class="step"><h3>Уход</h3><p>Показываем, чем и как укладывать, чтобы форма держалась до следующего визита.</p></div>
+  </div>
+</div></section>
+
+<section id="booking" class="booking"><div class="wrap">
+  <div>
+    <div class="eyebrow">Запись</div>
+    <h2>Записаться<span>.</span></h2>
+    <p class="lead">Оставьте имя и телефон — перезвоним в течение 15 минут в рабочее время и подтвердим время.</p>
+    <div class="contacts">
+      <span><b>Адрес:</b> Пермь, ул. Ленина, 42</span>
+      <span><b>Часы:</b> ежедневно 10:00–21:00</span>
+      <span><b>Телефон:</b> <a href="tel:+73420000000">+7 (342) 000-00-00</a></span>
+      <span><b>Почта:</b> <a href="mailto:hello@topor-barber.ru">hello@topor-barber.ru</a></span>
+    </div>
+  </div>
+  <div>
+    <form id="form">
+      <div><label for="name">Имя</label><input id="name" name="name" placeholder="Как к вам обращаться" required></div>
+      <div><label for="phone">Телефон</label><input id="phone" name="phone" type="tel" placeholder="+7 (___) ___-__-__" required></div>
+      <div><label for="service">Услуга</label>
+        <select id="service" name="service">
+          <option>Мужская стрижка — 1 800 ₽</option>
+          <option>Стрижка машинкой — 1 200 ₽</option>
+          <option>Оформление бороды — 1 000 ₽</option>
+          <option>Бритьё опасной бритвой — 1 500 ₽</option>
+          <option>Камуфляж седины — 1 400 ₽</option>
+          <option>Отец и сын — 2 600 ₽</option>
+        </select>
+      </div>
+      <button class="btn" type="submit">Отправить заявку</button>
+      <div class="note">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</div>
+      <div class="ok" id="ok">Спасибо! Заявка принята — перезвоним в течение 15 минут.</div>
+    </form>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <span>Барбершоп «Топор» · Пермь, ул. Ленина, 42 · ежедневно 10:00–21:00</span>
+  <span><a href="tel:+73420000000">+7 (342) 000-00-00</a></span>
+</div></footer>
+
+<script>
+document.getElementById('form').addEventListener('submit', function(e){
+  e.preventDefault();
+  var ok = document.getElementById('ok');
+  ok.style.display = 'block';
+  this.querySelector('button[type=submit]').disabled = true;
+  this.querySelector('button[type=submit]').textContent = 'Отправлено';
+  this.querySelector('button[type=submit]').style.opacity = '.6';
+});
+</script>
+</body>
+</html>
